@@ -1,0 +1,190 @@
+@charset "UTF-8";
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Noto Sans KR", sans-serif;
+}
+
+a {
+    color: #7f562c;
+    text-decoration: dashed;
+}
+
+a:hover {
+    color: #4e2b05;
+    background-color: #ffffff;
+}
+
+header {
+    padding: 32px;
+}
+
+img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+}
+
+footer {
+    padding: 20px 30px;
+}
+
+body {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.style-logo {
+    display: block;
+    width: 110px;
+}
+
+.style-nav ul {
+    list-style-type: none;
+}
+
+.style-nav li {
+    color: #a15529;
+    text-align: center;
+    display: block;
+    padding: 8px;
+}
+
+.hero {
+    background-image: 
+    url(../source/main.png);
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+    padding: 20px 20px 50px 20px;
+    color: #7f562c;
+    text-align: center;
+}
+
+h2 {
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 1px;
+}
+
+
+h3 {
+    font: 16px;
+    font-weight: 400;
+    margin-bottom: 400px;
+}
+
+h4 {
+    font: 16px;
+    font-weight: 300;
+    margin-bottom: 35px;
+}
+
+p {
+    font: 16px;
+    font-weight: 400;
+    margin-bottom: 35px;
+}
+
+.button {
+    background-color: #7f562c;
+    padding: 8px 30px;
+    border-radius: 20px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.info-box-tan {
+    background-color: #b9ad64;
+    color: #fff;
+    padding: 30px 30px 60px;
+    text-align: center;
+}
+
+
+.info-box-dark {
+    background-color: rgb(122, 194, 138);
+    color: #fff;
+    padding: 30px 30px 60px;
+    text-align: center;
+}
+
+.footer-text {
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+
+.col {
+    width: 100%;
+}
+
+.row:before, .row:after {
+    content: "";
+    display: table;
+}
+
+.row:after {
+    clear: both;
+}
+
+
+/*tablet*/
+
+@media(min-width:768px) {
+    body {
+        max-width: 778px;
+    }
+
+    .style-nav ul li {
+        display: inline-block;
+    }
+
+    .style-nav ul {
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 40px;
+        margin-bottom: 90px;
+    }
+
+    h2 {
+        margin-bottom: 16px;
+    }
+
+    .col-md-one-half {
+        width: 50%;
+    }
+
+    .col {
+        float: left;
+        padding: 20px 7px 14px;
+    }
+}
+
+
+/*desktop*/
+
+
+@media(min-width:1024px) {
+    body {
+        max-width: 1200px;
+    }
+
+    .style-logo {
+        float: left;
+    }
+
+    .style-nav {
+        float: right;
+    }
+
+    .col-lg-one-fourth {
+        width: 25%;
+    }
+}
